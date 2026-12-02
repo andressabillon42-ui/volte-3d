@@ -1,0 +1,475 @@
+{
+ "iphone-18-pro-max": {
+  "modelo": "iPhone 18 Pro Max",
+  "colores": [
+   "Black",
+   "Silver",
+   "Glacier",
+   "Burgundy"
+  ]
+ },
+ "iphone-18-pro": {
+  "modelo": "iPhone 18 Pro",
+  "colores": [
+   "Black",
+   "Silver",
+   "Glacier",
+   "Burgundy"
+  ]
+ },
+ "iphone-duo": {
+  "modelo": "iPhone Duo",
+  "colores": [
+   "Night Sky",
+   "Star White"
+  ]
+ },
+ "iphone-17e": {
+  "modelo": "iPhone 17e",
+  "colores": [
+   "Black",
+   "White",
+   "Soft Pink"
+  ]
+ },
+ "iphone-17-pro-max": {
+  "modelo": "iPhone 17 Pro Max",
+  "colores": [
+   "Silver",
+   "Cosmic Orange",
+   "Deep Blue"
+  ]
+ },
+ "iphone-17-pro": {
+  "modelo": "iPhone 17 Pro",
+  "colores": [
+   "Silver",
+   "Cosmic Orange",
+   "Deep Blue"
+  ]
+ },
+ "iphone-17": {
+  "modelo": "iPhone 17",
+  "colores": [
+   "Black",
+   "White",
+   "Mist Blue",
+   "Sage",
+   "Lavender"
+  ]
+ },
+ "iphone-air": {
+  "modelo": "iPhone Air",
+  "colores": [
+   "Space Black",
+   "Cloud White",
+   "Light Gold",
+   "Sky Blue"
+  ]
+ },
+ "iphone-16e": {
+  "modelo": "iPhone 16e",
+  "colores": [
+   "Black",
+   "White"
+  ]
+ },
+ "iphone-16-pro-max": {
+  "modelo": "iPhone 16 Pro Max",
+  "colores": [
+   "Black Titanium",
+   "White Titanium",
+   "Natural Titanium",
+   "Desert Titanium"
+  ]
+ },
+ "iphone-16-pro": {
+  "modelo": "iPhone 16 Pro",
+  "colores": [
+   "Black Titanium",
+   "White Titanium",
+   "Natural Titanium",
+   "Desert Titanium"
+  ]
+ },
+ "iphone-16-plus": {
+  "modelo": "iPhone 16 Plus",
+  "colores": [
+   "Black",
+   "White",
+   "Pink",
+   "Teal",
+   "Ultramarine"
+  ]
+ },
+ "iphone-16": {
+  "modelo": "iPhone 16",
+  "colores": [
+   "Black",
+   "White",
+   "Pink",
+   "Teal",
+   "Ultramarine"
+  ]
+ },
+ "iphone-15-pro-max": {
+  "modelo": "iPhone 15 Pro Max",
+  "colores": [
+   "Black Titanium",
+   "White Titanium",
+   "Blue Titanium",
+   "Natural Titanium"
+  ]
+ },
+ "iphone-15-pro": {
+  "modelo": "iPhone 15 Pro",
+  "colores": [
+   "Black Titanium",
+   "White Titanium",
+   "Blue Titanium",
+   "Natural Titanium"
+  ]
+ },
+ "iphone-15-plus": {
+  "modelo": "iPhone 15 Plus",
+  "colores": [
+   "Black",
+   "Blue",
+   "Green",
+   "Yellow",
+   "Pink"
+  ]
+ },
+ "iphone-15": {
+  "modelo": "iPhone 15",
+  "colores": [
+   "Black",
+   "Blue",
+   "Green",
+   "Yellow",
+   "Pink"
+  ]
+ },
+ "iphone-14-pro-max": {
+  "modelo": "iPhone 14 Pro Max",
+  "colores": [
+   "Silver",
+   "Gold",
+   "Space Black",
+   "Deep Purple"
+  ]
+ },
+ "iphone-14-pro": {
+  "modelo": "iPhone 14 Pro",
+  "colores": [
+   "Silver",
+   "Gold",
+   "Space Black",
+   "Deep Purple"
+  ]
+ },
+ "iphone-14-plus": {
+  "modelo": "iPhone 14 Plus",
+  "colores": [
+   "Midnight",
+   "Starlight",
+   "(PRODUCT)RED",
+   "Blue",
+   "Purple",
+   "Yellow"
+  ]
+ },
+ "iphone-14": {
+  "modelo": "iPhone 14",
+  "colores": [
+   "Midnight",
+   "Starlight",
+   "(PRODUCT)RED",
+   "Blue",
+   "Purple",
+   "Yellow"
+  ]
+ },
+ "iphone-se-3-a-generacion": {
+  "modelo": "iPhone SE (3.ª generación)",
+  "colores": [
+   "(PRODUCT)RED",
+   "Starlight",
+   "Midnight"
+  ]
+ },
+ "galaxy-s26-ultra": {
+  "modelo": "Galaxy S26 Ultra",
+  "colores": []
+ },
+ "galaxy-s26-plus": {
+  "modelo": "Galaxy S26+",
+  "colores": [
+   "Black",
+   "Cobalt Violet",
+   "Sky Blue",
+   "White"
+  ]
+ },
+ "galaxy-s26": {
+  "modelo": "Galaxy S26",
+  "colores": [
+   "Black",
+   "Cobalt Violet",
+   "Sky Blue",
+   "White"
+  ]
+ },
+ "galaxy-s26-fe": {
+  "modelo": "Galaxy S26 FE",
+  "colores": [
+   "Graphite",
+   "Blueberry",
+   "Pistachio"
+  ]
+ },
+ "galaxy-s25-ultra": {
+  "modelo": "Galaxy S25 Ultra",
+  "colores": [
+   "Titanium Silverblue",
+   "Titanium Black",
+   "Titanium Whitesilver",
+   "Titanium Gray"
+  ]
+ },
+ "galaxy-s25-edge": {
+  "modelo": "Galaxy S25 Edge",
+  "colores": [
+   "Titanium Icyblue",
+   "Titanium Silver",
+   "Titanium Jetblack"
+  ]
+ },
+ "galaxy-s25-plus": {
+  "modelo": "Galaxy S25+",
+  "colores": [
+   "Icyblue",
+   "Mint",
+   "Navy",
+   "Silver Shadow"
+  ]
+ },
+ "galaxy-s25": {
+  "modelo": "Galaxy S25",
+  "colores": [
+   "Icyblue",
+   "Mint",
+   "Navy",
+   "Silver Shadow"
+  ]
+ },
+ "galaxy-s25-fe": {
+  "modelo": "Galaxy S25 FE",
+  "colores": [
+   "Icyblue",
+   "Jetblack",
+   "Navy",
+   "White"
+  ]
+ },
+ "galaxy-s24-ultra": {
+  "modelo": "Galaxy S24 Ultra",
+  "colores": [
+   "Titanium Black",
+   "Titanium Grey",
+   "Titanium Violet",
+   "Titanium Yellow"
+  ]
+ },
+ "galaxy-s24-plus": {
+  "modelo": "Galaxy S24+",
+  "colores": [
+   "Onyx Black",
+   "Marble Grey",
+   "Cobalt Violet",
+   "Amber Yellow"
+  ]
+ },
+ "galaxy-s24": {
+  "modelo": "Galaxy S24",
+  "colores": [
+   "Onyx Black",
+   "Marble Grey",
+   "Cobalt Violet",
+   "Amber Yellow"
+  ]
+ },
+ "galaxy-s24-fe": {
+  "modelo": "Galaxy S24 FE",
+  "colores": [
+   "Blue",
+   "Graphite",
+   "Gray",
+   "Mint",
+   "Yellow"
+  ]
+ },
+ "galaxy-s23-ultra": {
+  "modelo": "Galaxy S23 Ultra",
+  "colores": [
+   "Phantom Black",
+   "Cream",
+   "Green",
+   "Lavender"
+  ]
+ },
+ "galaxy-s23-plus": {
+  "modelo": "Galaxy S23+",
+  "colores": [
+   "Phantom Black",
+   "Cream",
+   "Green",
+   "Lavender"
+  ]
+ },
+ "galaxy-s23": {
+  "modelo": "Galaxy S23",
+  "colores": [
+   "Phantom Black",
+   "Cream",
+   "Green",
+   "Lavender"
+  ]
+ },
+ "galaxy-s23-fe": {
+  "modelo": "Galaxy S23 FE",
+  "colores": [
+   "Graphite",
+   "Cream",
+   "Purple",
+   "Mint"
+  ]
+ },
+ "galaxy-s22-ultra": {
+  "modelo": "Galaxy S22 Ultra",
+  "colores": [
+   "Phantom White",
+   "Phantom Black",
+   "Green",
+   "Burgundy"
+  ]
+ },
+ "galaxy-s22-plus": {
+  "modelo": "Galaxy S22+",
+  "colores": [
+   "Phantom White",
+   "Phantom Black",
+   "Green",
+   "Pink Gold"
+  ]
+ },
+ "galaxy-s22": {
+  "modelo": "Galaxy S22",
+  "colores": [
+   "Phantom White",
+   "Phantom Black",
+   "Green",
+   "Pink Gold"
+  ]
+ },
+ "galaxy-s21-fe": {
+  "modelo": "Galaxy S21 FE",
+  "colores": [
+   "White",
+   "Graphite",
+   "Lavender",
+   "Olive"
+  ]
+ },
+ "galaxy-a57-5g": {
+  "modelo": "Galaxy A57 5G",
+  "colores": [
+   "Awesome Lilac",
+   "Awesome Icyblue",
+   "Awesome Navy Blue",
+   "Awesome Gray"
+  ]
+ },
+ "galaxy-a37-5g": {
+  "modelo": "Galaxy A37 5G",
+  "colores": [
+   "Awesome Graygreen",
+   "Awesome Lavender",
+   "Awesome Charcoal",
+   "Awesome White"
+  ]
+ },
+ "galaxy-a27-5g": {
+  "modelo": "Galaxy A27 5G",
+  "colores": [
+   "Black",
+   "Blue",
+   "Light Green",
+   "Light Pink"
+  ]
+ },
+ "galaxy-a18-lte": {
+  "modelo": "Galaxy A18 LTE",
+  "colores": []
+ },
+ "galaxy-a17-lte": {
+  "modelo": "Galaxy A17 LTE",
+  "colores": [
+   "Black",
+   "Gray",
+   "Light Blue"
+  ]
+ },
+ "galaxy-a08-lte": {
+  "modelo": "Galaxy A08 LTE",
+  "colores": []
+ },
+ "galaxy-a07s-lte": {
+  "modelo": "Galaxy A07s LTE",
+  "colores": []
+ },
+ "galaxy-a07": {
+  "modelo": "Galaxy A07",
+  "colores": [
+   "Black",
+   "Light Violet",
+   "Dark Green"
+  ]
+ },
+ "galaxy-a36-5g": {
+  "modelo": "Galaxy A36 5G",
+  "colores": [
+   "Awesome Lavender",
+   "Awesome White",
+   "Awesome Lime",
+   "Awesome Black"
+  ]
+ },
+ "galaxy-a26-5g": {
+  "modelo": "Galaxy A26 5G",
+  "colores": [
+   "Black",
+   "White",
+   "Mint",
+   "Peach Pink"
+  ]
+ },
+ "galaxy-a35-5g": {
+  "modelo": "Galaxy A35 5G",
+  "colores": [
+   "Awesome Iceblue",
+   "Awesome Lilac",
+   "Awesome Lemon",
+   "Awesome Navy"
+  ]
+ },
+ "galaxy-a53-5g": {
+  "modelo": "Galaxy A53 5G",
+  "colores": [
+   "Awesome Black",
+   "Awesome White",
+   "Awesome Blue",
+   "Awesome Peach"
+  ]
+ }
+}
